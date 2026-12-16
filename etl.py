@@ -1,3 +1,6 @@
+# git add etl.py data/superstore.db
+# git commit -m "Complete Pandas ETL and load 4 normalized tables into SQLite"
+
 import sqlite3
 import pandas as pd
 
